@@ -71,13 +71,6 @@ https://github.com/KhalidElHaiek-Dev/TCMD
 
 Desktop business application built with C#, SQL Server, ADO.NET, and layered architecture.
 
-### Student CRUD API
-
-REST API project focused on CRUD operations, database access, and client-server communication.
-
-### Weather App
-
-Frontend application using HTML, CSS, JavaScript, Fetch API, and a public weather API.
 
 ### Shop / Checkout App
 
