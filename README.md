@@ -1,86 +1,86 @@
-# Hi, I'm Khalid 👋
+# Hi, I'm Khalid El Haiek 👋
 
-I'm a C#/.NET developer focused on building practical, database-driven business applications with ASP.NET Core, SQL Server, Entity Framework Core, REST APIs, and modern software engineering practices.
+**.NET Backend Developer | C# | ASP.NET Core | SQL Server**
 
-My current focus is backend and full-stack .NET development, with particular attention to application architecture, authentication and authorization, database design, automated testing, concurrency handling, and maintainable code.
+I'm a .NET developer focused on building secure, reliable, and maintainable business applications using C#, ASP.NET Core, Entity Framework Core, and SQL Server.
 
-## Tech Stack
+My interests include software architecture, database design, application security, automated testing, and data integrity.
 
-- C# / .NET
-- ASP.NET Core
-- Entity Framework Core
-- SQL Server / T-SQL
-- REST APIs
-- ASP.NET Core Identity
-- Authentication & Role-Based Authorization
-- HTML, CSS, JavaScript
-- Git & GitHub
-- xUnit
-- Playwright
-- GitHub Actions
-- Layered Architecture
-- SOLID Principles
+**Open to remote .NET development opportunities.**
 
-## Current Focus
+## Technical Skills
 
-- Building production-style ASP.NET Core business applications
-- Designing clean Domain, Application, Infrastructure, and API layers
-- Building secure REST APIs with authentication and authorization
-- Working with relational data using EF Core and SQL Server
-- Writing Domain, Integration, and End-to-End tests
-- Improving application reliability, concurrency handling, and maintainability
-- Using CI to automatically build and validate projects
+- **Languages:** C#, SQL, JavaScript, HTML, CSS
+- **Backend:** .NET, ASP.NET Core, MVC, REST APIs
+- **Data Access:** Entity Framework Core, ADO.NET
+- **Database:** SQL Server, T-SQL
+- **Security:** ASP.NET Core Identity, Authentication, Authorization
+- **Testing:** xUnit, Integration Testing, Playwright
+- **Tools & CI:** Git, GitHub, GitHub Actions
+- **Architecture:** Layered Architecture, SOLID Principles
 
-## Featured Project
+## Featured Projects
 
-### TCMD — Training Center Management Dashboard
+### 01 — IMS | Inventory Management System
 
-A full-stack training center management system built with ASP.NET Core, Entity Framework Core, SQL Server, and native JavaScript.
+A web-based inventory management system built with ASP.NET Core MVC, Entity Framework Core, SQL Server, and ASP.NET Core Identity.
 
-TCMD manages:
+**Key engineering features:**
 
-- Students
-- Instructors
-- Courses
-- Training Groups
-- Enrollments
-- Sessions
-- Attendance
-- Staff Accounts
-
-Key engineering features include:
-
-- ASP.NET Core Identity cookie authentication
-- Administrator, Staff, and Instructor roles
-- Assignment-based Instructor authorization
-- Antiforgery protection
-- Standardized ProblemDetails responses
-- SQL Server rowversion optimistic concurrency
-- Responsive and accessible browser interface
-- Domain tests with xUnit
-- SQL-backed integration tests
-- Playwright end-to-end browser tests
+- Product, category, supplier, and inventory management
+- Purchase and sale transaction management
+- Transactional stock integrity
+- Optimistic concurrency control
+- Purchase idempotency
+- Authentication and role-based authorization
+- 84 automated regression tests
 - GitHub Actions continuous integration
 
-Repository:
-https://github.com/KhalidElHaiek-Dev/TCMD
+[View Repository](https://github.com/KhalidElHaiek-Dev/IMS-Inventory-Management-System)
 
-## Other Projects
+### 02 — TCMD | Training Center Management Dashboard
 
-### DVLD — Driving License Management System
+A full-stack training center management application built with ASP.NET Core, REST APIs, Entity Framework Core, SQL Server, and JavaScript.
 
-Desktop business application built with C#, SQL Server, ADO.NET, and layered architecture.
+**Key engineering features:**
 
+- Modular architecture
+- Domain modeling and business rules
+- REST API design
+- Role-based and resource-based authorization
+- Optimistic concurrency control
+- Domain and SQL-backed integration tests
+- Playwright end-to-end testing
+- GitHub Actions continuous integration
 
-### Shop / Checkout App
+[View Repository](https://github.com/KhalidElHaiek-Dev/TCMD)
 
-Web application focused on DOM manipulation, shopping-cart logic, and user interaction.
+### 03 — DVLD | Driving License Management System
 
-## What I'm Building Toward
+A desktop business application built with C#, Windows Forms, ADO.NET, and SQL Server.
 
-I'm working toward becoming a professional .NET backend developer capable of designing and building complete business applications from domain modeling and database design to secure APIs, automated testing, and deployment workflows.
+**Key engineering features:**
 
-## Contact
+- Three-tier architecture
+- Object-oriented programming
+- Relational database design
+- SQL stored procedures
+- Driving license lifecycle management
+- Business logic and data validation
 
-- GitHub: KhalidElHaiek-Dev
-- Location: Morocco
+[View Repository](https://github.com/KhalidElHaiek-Dev/DVLD-Driving-License-Management-System)
+
+## Engineering Focus
+
+- Software Architecture & SOLID Principles
+- Database Design & Transactions
+- Concurrency Control & Data Integrity
+- Authentication & Authorization
+- Automated Testing & Continuous Integration
+- Clean and Maintainable Code
+
+## Professional Availability
+
+- Based in Morocco
+- Open to remote .NET development opportunities
+- Interested in backend engineering and business application development
